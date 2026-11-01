@@ -22,16 +22,16 @@ import type {
 // ============================================================================
 
 export const KPI_SISTEMA: KpiResumen = {
-  "activosTotalesCRC": 28314043393736,
-  "activosTotalesUSD": 63417572051,
-  "activosRopCRC": 15472154859965,
-  "pesoPibRop": 32.8,
+  "activosTotalesCRC": 28750305724823,
+  "activosTotalesUSD": 63290418978,
+  "activosRopCRC": 15710549576406,
+  "pesoPibRop": 33.3,
   "totalAfiliados": 3304845,
   "totalCotizantes": 1432982,
   "tasaDensidadCotizacion": 43.36,
-  "rentabilidadReal5aPonderada": 5.06,
+  "rentabilidadReal5aPonderada": 5.05,
   "comisionPromedio": 0.35,
-  "tipoCambioBccr": 446.47,
+  "tipoCambioBccr": 454.26,
   "fechaCorte": "2026-09-30"
 };
 
@@ -42,7 +42,7 @@ export const OPERADORAS: OperadoraInfo[] = [
     "nombre": "Popular Pensiones",
     "nombreCorto": "Popular",
     "casaMatriz": "Banco Popular y de Desarrollo Comunal",
-    "cuotaMercado": 40.8,
+    "cuotaMercado": 41,
     "colorHex": "#0284c7",
     "colorTailwind": "border-sky-500 text-sky-400 bg-sky-950/30",
     "descripcion": "Líder absoluto de mercado por activos y afiliados. Recibe la asignación legal por defecto de trabajadores no inscritos. Mayor cobertura territorial.",
@@ -54,7 +54,7 @@ export const OPERADORAS: OperadoraInfo[] = [
     "nombre": "BN Vital",
     "nombreCorto": "BN Vital",
     "casaMatriz": "Banco Nacional de Costa Rica",
-    "cuotaMercado": 18.6,
+    "cuotaMercado": 18.5,
     "colorHex": "#16a34a",
     "colorTailwind": "border-green-500 text-green-400 bg-green-950/30",
     "descripcion": "Segunda mayor operadora del país. Red de distribución bancaria más extensa a nivel nacional con fuerte peso corporativo e institucional.",
@@ -66,7 +66,7 @@ export const OPERADORAS: OperadoraInfo[] = [
     "nombre": "BCR Pensión",
     "nombreCorto": "BCR",
     "casaMatriz": "Banco de Costa Rica",
-    "cuotaMercado": 11,
+    "cuotaMercado": 10.9,
     "colorHex": "#2563eb",
     "colorTailwind": "border-blue-500 text-blue-400 bg-blue-950/30",
     "descripcion": "Tercera posición del mercado. Muy consolidada en el sector empresarial e institucional ligado al conglomerado financiero BCR.",
@@ -78,7 +78,7 @@ export const OPERADORAS: OperadoraInfo[] = [
     "nombre": "BAC San José Pensiones",
     "nombreCorto": "BAC",
     "casaMatriz": "Grupo Financiero BAC Credomatic / Aval",
-    "cuotaMercado": 15.9,
+    "cuotaMercado": 15.8,
     "colorHex": "#dc2626",
     "colorTailwind": "border-red-500 text-red-400 bg-red-950/30",
     "descripcion": "Líder del sector privado. Fuerte captación de masa salarial multinacional, plataformas digitales avanzadas y planes voluntarios en USD.",
@@ -102,7 +102,7 @@ export const OPERADORAS: OperadoraInfo[] = [
     "nombre": "Vida Plena OPC",
     "nombreCorto": "Vida Plena",
     "casaMatriz": "Junta de Pensiones del Magisterio Nacional (JUPEMA)",
-    "cuotaMercado": 11.5,
+    "cuotaMercado": 11.4,
     "colorHex": "#d97706",
     "colorTailwind": "border-amber-500 text-amber-400 bg-amber-950/30",
     "descripcion": "Nicho magisterial y educativo. Fuerte arraigo en educadores y administrativos de escuelas, colegios y universidades públicas.",
@@ -202,33 +202,33 @@ export const HISTORICO_COMISIONES: ComisionHistorica[] = [
 export const PORTAFOLIO_MACRO: PortafolioMacro[] = [
   {
     "categoria": "Gobierno Central (Ministerio de Hacienda)",
-    "montoCRC": 7962977980470,
-    "montoUSD": 17835415550,
-    "porcentaje": 52.9,
+    "montoCRC": 8063740057026,
+    "montoUSD": 17751375990,
+    "porcentaje": 52.5,
     "color": "#0284c7",
     "descripcion": "Títulos de Deuda Interna soberana (bonos BTP en colones y dólares). Alta rentabilidad libre de riesgo crediticio pero sujeta a riesgo fiscal local."
   },
   {
     "categoria": "Inversiones en el Exterior (ETFs / Deuda Global)",
-    "montoCRC": 6114262361370,
-    "montoUSD": 13694676823,
-    "porcentaje": 40.7,
+    "montoCRC": 6357136028180,
+    "montoUSD": 13994487800,
+    "porcentaje": 41.4,
     "color": "#10b981",
     "descripcion": "Vehículos de renta variable global (Vanguard S&P 500, iShares MSCI) y bonos grado de inversión. Proporciona diversificación cambiaria y geográfica."
   },
   {
     "categoria": "Banco Central y Sector Financiero Público",
-    "montoCRC": 649631452153,
-    "montoUSD": 1455039425,
-    "porcentaje": 4.3,
+    "montoCRC": 638364468787,
+    "montoUSD": 1405284350,
+    "porcentaje": 4.2,
     "color": "#6366f1",
     "descripcion": "Bonos de estabilización monetaria del BCCR y certificados de depósito de bancos estatales (BNCR, BCR)."
   },
   {
     "categoria": "Sector Privado y Corporativo Local",
-    "montoCRC": 313960716386,
-    "montoUSD": 703206747,
-    "porcentaje": 2.1,
+    "montoCRC": 308094917798,
+    "montoUSD": 678234751,
+    "porcentaje": 2,
     "color": "#f59e0b",
     "descripcion": "Emisiones corporativas, fideicomisos de obra pública, cuotas de fondos de inversión y notas estructuradas locales."
   }
@@ -341,62 +341,62 @@ export const MOVILIDAD_RESUMEN: MovilidadResumen[] = [
   {
     "operadoraId": "POPULAR",
     "nombre": "Popular Pensiones",
-    "entradasPersonas": 4568,
-    "salidasPersonas": 13908,
-    "saldoNetoPersonas": -9340,
-    "entradasMontoCRC": 41564988592,
-    "salidasMontoCRC": 39889008959,
-    "saldoNetoMontoCRC": 1675979633
+    "entradasPersonas": 5697,
+    "salidasPersonas": 15986,
+    "saldoNetoPersonas": -10289,
+    "entradasMontoCRC": 51077852374,
+    "salidasMontoCRC": 46413664490,
+    "saldoNetoMontoCRC": 4664187884
   },
   {
     "operadoraId": "BN-VITAL",
     "nombre": "BN Vital",
-    "entradasPersonas": 8841,
-    "salidasPersonas": 4315,
-    "saldoNetoPersonas": 4526,
-    "entradasMontoCRC": 21838280518,
-    "salidasMontoCRC": 24125295547,
-    "saldoNetoMontoCRC": -2287015030
+    "entradasPersonas": 10135,
+    "salidasPersonas": 4818,
+    "saldoNetoPersonas": 5317,
+    "entradasMontoCRC": 25457398801,
+    "salidasMontoCRC": 27217513178,
+    "saldoNetoMontoCRC": -1760114377
   },
   {
     "operadoraId": "BCR-PENSION",
     "nombre": "BCR Pensión",
-    "entradasPersonas": 3904,
-    "salidasPersonas": 3463,
-    "saldoNetoPersonas": 441,
-    "entradasMontoCRC": 16148501882,
-    "salidasMontoCRC": 20987667016,
-    "saldoNetoMontoCRC": -4839165134
+    "entradasPersonas": 4480,
+    "salidasPersonas": 4122,
+    "saldoNetoPersonas": 358,
+    "entradasMontoCRC": 18159423674,
+    "salidasMontoCRC": 25898306505,
+    "saldoNetoMontoCRC": -7738882832
   },
   {
     "operadoraId": "BACSJ PENSIONES",
     "nombre": "BAC San José Pensiones",
-    "entradasPersonas": 7122,
-    "salidasPersonas": 3223,
-    "saldoNetoPersonas": 3899,
-    "entradasMontoCRC": 18973598145,
-    "salidasMontoCRC": 13496202266,
-    "saldoNetoMontoCRC": 5477395879
+    "entradasPersonas": 8092,
+    "salidasPersonas": 3899,
+    "saldoNetoPersonas": 4193,
+    "entradasMontoCRC": 23178374296,
+    "salidasMontoCRC": 16251924494,
+    "saldoNetoMontoCRC": 6926449801
   },
   {
     "operadoraId": "CCSS-OPC",
     "nombre": "CCSS OPC",
-    "entradasPersonas": 1104,
-    "salidasPersonas": 894,
-    "saldoNetoPersonas": 210,
-    "entradasMontoCRC": 3680009617,
-    "salidasMontoCRC": 5467635649,
-    "saldoNetoMontoCRC": -1787626032
+    "entradasPersonas": 1507,
+    "salidasPersonas": 993,
+    "saldoNetoPersonas": 514,
+    "entradasMontoCRC": 5063478593,
+    "salidasMontoCRC": 6032793777,
+    "saldoNetoMontoCRC": -969315184
   },
   {
     "operadoraId": "VIDA PLENA",
     "nombre": "Vida Plena OPC",
-    "entradasPersonas": 944,
-    "salidasPersonas": 680,
-    "saldoNetoPersonas": 264,
-    "entradasMontoCRC": 9595233808,
-    "salidasMontoCRC": 7834803125,
-    "saldoNetoMontoCRC": 1760430683
+    "entradasPersonas": 825,
+    "salidasPersonas": 918,
+    "saldoNetoPersonas": -93,
+    "entradasMontoCRC": 9516643924,
+    "salidasMontoCRC": 10638969217,
+    "saldoNetoMontoCRC": -1122325293
   }
 ];
 
@@ -819,373 +819,14 @@ export const GLOSARIO: GlosarioItem[] = [
 // Según estándar metodológico de la SUPEN / CONASSIF
 // ==========================================
 
+// ==========================================
+// SERIES TEMPORALES MULTI-GRANULARIDAD (DÍAS, MESES, AÑOS)
+// Según estándar metodológico de la SUPEN / CONASSIF
+// ==========================================
+
 export const SERIE_DIARIA_VALOR_CUOTA: ValorCuotaDiario[] = [
   {
     "dia": 1,
-    "fecha": "2026-09-01",
-    "valores": {
-      "POPULAR": 13953.17,
-      "BN-VITAL": 13773.84,
-      "BCR-PENSION": 13460.15,
-      "BACSJ PENSIONES": 13545.69,
-      "CCSS-OPC": 15352.13,
-      "VIDA PLENA": 15461.45
-    },
-    "promedioSistema": 14257.74,
-    "variacionDiariaPct": 0
-  },
-  {
-    "dia": 2,
-    "fecha": "2026-09-02",
-    "valores": {
-      "POPULAR": 13957.21,
-      "BN-VITAL": 13720.09,
-      "BCR-PENSION": 13461.16,
-      "BACSJ PENSIONES": 13548.85,
-      "CCSS-OPC": 15400.35,
-      "VIDA PLENA": 15568.62
-    },
-    "promedioSistema": 14276.05,
-    "variacionDiariaPct": 0.13
-  },
-  {
-    "dia": 3,
-    "fecha": "2026-09-03",
-    "valores": {
-      "POPULAR": 14040.8,
-      "BN-VITAL": 13790.53,
-      "BCR-PENSION": 13539.43,
-      "BACSJ PENSIONES": 13637.19,
-      "CCSS-OPC": 15470.09,
-      "VIDA PLENA": 15619.22
-    },
-    "promedioSistema": 14349.54,
-    "variacionDiariaPct": 0.51
-  },
-  {
-    "dia": 4,
-    "fecha": "2026-09-04",
-    "valores": {
-      "POPULAR": 14066.48,
-      "BN-VITAL": 13850.95,
-      "BCR-PENSION": 13549.98,
-      "BACSJ PENSIONES": 13633.96,
-      "CCSS-OPC": 15515.27,
-      "VIDA PLENA": 15626.43
-    },
-    "promedioSistema": 14373.85,
-    "variacionDiariaPct": 0.17
-  },
-  {
-    "dia": 5,
-    "fecha": "2026-09-05",
-    "valores": {
-      "POPULAR": 14062.16,
-      "BN-VITAL": 13846.74,
-      "BCR-PENSION": 13546.72,
-      "BACSJ PENSIONES": 13630.89,
-      "CCSS-OPC": 15510.67,
-      "VIDA PLENA": 15623.45
-    },
-    "promedioSistema": 14370.11,
-    "variacionDiariaPct": -0.03
-  },
-  {
-    "dia": 6,
-    "fecha": "2026-09-06",
-    "valores": {
-      "POPULAR": 14063.71,
-      "BN-VITAL": 13848.23,
-      "BCR-PENSION": 13548.4,
-      "BACSJ PENSIONES": 13632.76,
-      "CCSS-OPC": 15512.45,
-      "VIDA PLENA": 15625.14
-    },
-    "promedioSistema": 14371.78,
-    "variacionDiariaPct": 0.01
-  },
-  {
-    "dia": 7,
-    "fecha": "2026-09-07",
-    "valores": {
-      "POPULAR": 14075.92,
-      "BN-VITAL": 13869.84,
-      "BCR-PENSION": 13555.49,
-      "BACSJ PENSIONES": 13633.66,
-      "CCSS-OPC": 15519.24,
-      "VIDA PLENA": 15632.96
-    },
-    "promedioSistema": 14381.19,
-    "variacionDiariaPct": 0.07
-  },
-  {
-    "dia": 8,
-    "fecha": "2026-09-08",
-    "valores": {
-      "POPULAR": 14048.29,
-      "BN-VITAL": 13850.83,
-      "BCR-PENSION": 13531,
-      "BACSJ PENSIONES": 13607.37,
-      "CCSS-OPC": 15486.36,
-      "VIDA PLENA": 15601.52
-    },
-    "promedioSistema": 14354.23,
-    "variacionDiariaPct": -0.19
-  },
-  {
-    "dia": 9,
-    "fecha": "2026-09-09",
-    "valores": {
-      "POPULAR": 14041.22,
-      "BN-VITAL": 13834.34,
-      "BCR-PENSION": 13505.97,
-      "BACSJ PENSIONES": 13577.16,
-      "CCSS-OPC": 15485.34,
-      "VIDA PLENA": 15593.06
-    },
-    "promedioSistema": 14339.51,
-    "variacionDiariaPct": -0.1
-  },
-  {
-    "dia": 10,
-    "fecha": "2026-09-10",
-    "valores": {
-      "POPULAR": 13969.58,
-      "BN-VITAL": 13760.77,
-      "BCR-PENSION": 13464.57,
-      "BACSJ PENSIONES": 13537.44,
-      "CCSS-OPC": 15411.48,
-      "VIDA PLENA": 15534.99
-    },
-    "promedioSistema": 14279.81,
-    "variacionDiariaPct": -0.42
-  },
-  {
-    "dia": 11,
-    "fecha": "2026-09-11",
-    "valores": {
-      "POPULAR": 13986.67,
-      "BN-VITAL": 13753.97,
-      "BCR-PENSION": 13477.63,
-      "BACSJ PENSIONES": 13552.38,
-      "CCSS-OPC": 15422.49,
-      "VIDA PLENA": 15534.37
-    },
-    "promedioSistema": 14287.92,
-    "variacionDiariaPct": 0.06
-  },
-  {
-    "dia": 12,
-    "fecha": "2026-09-12",
-    "valores": {
-      "POPULAR": 13986.14,
-      "BN-VITAL": 13753.34,
-      "BCR-PENSION": 13477.52,
-      "BACSJ PENSIONES": 13552.41,
-      "CCSS-OPC": 15421.91,
-      "VIDA PLENA": 15534.64
-    },
-    "promedioSistema": 14287.66,
-    "variacionDiariaPct": 0
-  },
-  {
-    "dia": 13,
-    "fecha": "2026-09-13",
-    "valores": {
-      "POPULAR": 13987.81,
-      "BN-VITAL": 13754.83,
-      "BCR-PENSION": 13479.26,
-      "BACSJ PENSIONES": 13554.28,
-      "CCSS-OPC": 15423.71,
-      "VIDA PLENA": 15536.67
-    },
-    "promedioSistema": 14289.43,
-    "variacionDiariaPct": 0.01
-  },
-  {
-    "dia": 14,
-    "fecha": "2026-09-14",
-    "valores": {
-      "POPULAR": 13937.69,
-      "BN-VITAL": 13701.87,
-      "BCR-PENSION": 13431.11,
-      "BACSJ PENSIONES": 13517.02,
-      "CCSS-OPC": 15354.28,
-      "VIDA PLENA": 15505.98
-    },
-    "promedioSistema": 14241.32,
-    "variacionDiariaPct": -0.34
-  },
-  {
-    "dia": 15,
-    "fecha": "2026-09-15",
-    "valores": {
-      "POPULAR": 13944.99,
-      "BN-VITAL": 13708.84,
-      "BCR-PENSION": 13437.6,
-      "BACSJ PENSIONES": 13523.62,
-      "CCSS-OPC": 15362.21,
-      "VIDA PLENA": 15512.49
-    },
-    "promedioSistema": 14248.29,
-    "variacionDiariaPct": 0.05
-  },
-  {
-    "dia": 16,
-    "fecha": "2026-09-16",
-    "valores": {
-      "POPULAR": 13886.18,
-      "BN-VITAL": 13709.31,
-      "BCR-PENSION": 13442.89,
-      "BACSJ PENSIONES": 13524.94,
-      "CCSS-OPC": 15317.64,
-      "VIDA PLENA": 15474.51
-    },
-    "promedioSistema": 14225.91,
-    "variacionDiariaPct": -0.16
-  },
-  {
-    "dia": 17,
-    "fecha": "2026-09-17",
-    "valores": {
-      "POPULAR": 13967.83,
-      "BN-VITAL": 13712.46,
-      "BCR-PENSION": 13445.42,
-      "BACSJ PENSIONES": 13527.16,
-      "CCSS-OPC": 15377.91,
-      "VIDA PLENA": 15503.15
-    },
-    "promedioSistema": 14255.65,
-    "variacionDiariaPct": 0.21
-  },
-  {
-    "dia": 18,
-    "fecha": "2026-09-18",
-    "valores": {
-      "POPULAR": 13970.39,
-      "BN-VITAL": 13741.39,
-      "BCR-PENSION": 13435.21,
-      "BACSJ PENSIONES": 13508.03,
-      "CCSS-OPC": 15372.52,
-      "VIDA PLENA": 15495.61
-    },
-    "promedioSistema": 14253.86,
-    "variacionDiariaPct": -0.01
-  },
-  {
-    "dia": 19,
-    "fecha": "2026-09-19",
-    "valores": {
-      "POPULAR": 13973.08,
-      "BN-VITAL": 13743.88,
-      "BCR-PENSION": 13437.81,
-      "BACSJ PENSIONES": 13510.75,
-      "CCSS-OPC": 15375.43,
-      "VIDA PLENA": 15498.44
-    },
-    "promedioSistema": 14256.57,
-    "variacionDiariaPct": 0.02
-  },
-  {
-    "dia": 20,
-    "fecha": "2026-09-20",
-    "valores": {
-      "POPULAR": 13974.74,
-      "BN-VITAL": 13745.37,
-      "BCR-PENSION": 13439.56,
-      "BACSJ PENSIONES": 13512.62,
-      "CCSS-OPC": 15377.24,
-      "VIDA PLENA": 15500.45
-    },
-    "promedioSistema": 14258.33,
-    "variacionDiariaPct": 0.01
-  },
-  {
-    "dia": 21,
-    "fecha": "2026-09-21",
-    "valores": {
-      "POPULAR": 14099.05,
-      "BN-VITAL": 13824.27,
-      "BCR-PENSION": 13511.84,
-      "BACSJ PENSIONES": 13579.29,
-      "CCSS-OPC": 15492.66,
-      "VIDA PLENA": 15552.01
-    },
-    "promedioSistema": 14343.19,
-    "variacionDiariaPct": 0.6
-  },
-  {
-    "dia": 22,
-    "fecha": "2026-09-22",
-    "valores": {
-      "POPULAR": 14156.2,
-      "BN-VITAL": 13930.97,
-      "BCR-PENSION": 13560.44,
-      "BACSJ PENSIONES": 13623.57,
-      "CCSS-OPC": 15543.99,
-      "VIDA PLENA": 15596.9
-    },
-    "promedioSistema": 14402.01,
-    "variacionDiariaPct": 0.41
-  },
-  {
-    "dia": 23,
-    "fecha": "2026-09-23",
-    "valores": {
-      "POPULAR": 14148.6,
-      "BN-VITAL": 13938.55,
-      "BCR-PENSION": 13557.56,
-      "BACSJ PENSIONES": 13613.61,
-      "CCSS-OPC": 15536.27,
-      "VIDA PLENA": 15591.56
-    },
-    "promedioSistema": 14397.69,
-    "variacionDiariaPct": -0.03
-  },
-  {
-    "dia": 24,
-    "fecha": "2026-09-24",
-    "valores": {
-      "POPULAR": 14197.31,
-      "BN-VITAL": 13922.62,
-      "BCR-PENSION": 13563.45,
-      "BACSJ PENSIONES": 13623.56,
-      "CCSS-OPC": 15569.05,
-      "VIDA PLENA": 15593.49
-    },
-    "promedioSistema": 14411.58,
-    "variacionDiariaPct": 0.1
-  },
-  {
-    "dia": 25,
-    "fecha": "2026-09-25",
-    "valores": {
-      "POPULAR": 14230.42,
-      "BN-VITAL": 13975.06,
-      "BCR-PENSION": 13605.33,
-      "BACSJ PENSIONES": 13664.27,
-      "CCSS-OPC": 15595.54,
-      "VIDA PLENA": 15618.8
-    },
-    "promedioSistema": 14448.24,
-    "variacionDiariaPct": 0.25
-  },
-  {
-    "dia": 26,
-    "fecha": "2026-09-26",
-    "valores": {
-      "POPULAR": 14224.83,
-      "BN-VITAL": 13969.48,
-      "BCR-PENSION": 13601.04,
-      "BACSJ PENSIONES": 13660.13,
-      "CCSS-OPC": 15589.47,
-      "VIDA PLENA": 15615.17
-    },
-    "promedioSistema": 14443.35,
-    "variacionDiariaPct": -0.03
-  },
-  {
-    "dia": 27,
     "fecha": "2026-09-27",
     "valores": {
       "POPULAR": 14226.5,
@@ -1196,10 +837,10 @@ export const SERIE_DIARIA_VALOR_CUOTA: ValorCuotaDiario[] = [
       "VIDA PLENA": 15617.18
     },
     "promedioSistema": 14445.12,
-    "variacionDiariaPct": 0.01
+    "variacionDiariaPct": 0
   },
   {
-    "dia": 28,
+    "dia": 2,
     "fecha": "2026-09-28",
     "valores": {
       "POPULAR": 14196.17,
@@ -1213,7 +854,7 @@ export const SERIE_DIARIA_VALOR_CUOTA: ValorCuotaDiario[] = [
     "variacionDiariaPct": -0.16
   },
   {
-    "dia": 29,
+    "dia": 3,
     "fecha": "2026-09-29",
     "valores": {
       "POPULAR": 14226.13,
@@ -1225,6 +866,398 @@ export const SERIE_DIARIA_VALOR_CUOTA: ValorCuotaDiario[] = [
     },
     "promedioSistema": 14444.53,
     "variacionDiariaPct": 0.16
+  },
+  {
+    "dia": 4,
+    "fecha": "2026-09-30",
+    "valores": {
+      "POPULAR": 14276.53,
+      "BN-VITAL": 14015.64,
+      "BCR-PENSION": 13664.75,
+      "BACSJ PENSIONES": 13712.56,
+      "CCSS-OPC": 15622.21,
+      "VIDA PLENA": 15617.85
+    },
+    "promedioSistema": 14484.92,
+    "variacionDiariaPct": 0.28
+  },
+  {
+    "dia": 5,
+    "fecha": "2026-10-01",
+    "valores": {
+      "POPULAR": 14278.08,
+      "BN-VITAL": 13993.91,
+      "BCR-PENSION": 13613.33,
+      "BACSJ PENSIONES": 13648.49,
+      "CCSS-OPC": 15614.1,
+      "VIDA PLENA": 15611.11
+    },
+    "promedioSistema": 14459.84,
+    "variacionDiariaPct": -0.17
+  },
+  {
+    "dia": 6,
+    "fecha": "2026-10-02",
+    "valores": {
+      "POPULAR": 14356.77,
+      "BN-VITAL": 14085.5,
+      "BCR-PENSION": 13700.63,
+      "BACSJ PENSIONES": 13737.85,
+      "CCSS-OPC": 15740.81,
+      "VIDA PLENA": 15748.69
+    },
+    "promedioSistema": 14561.71,
+    "variacionDiariaPct": 0.7
+  },
+  {
+    "dia": 7,
+    "fecha": "2026-10-03",
+    "valores": {
+      "POPULAR": 14345.8,
+      "BN-VITAL": 14074.68,
+      "BCR-PENSION": 13691.88,
+      "BACSJ PENSIONES": 13729.31,
+      "CCSS-OPC": 15728.91,
+      "VIDA PLENA": 15740.91
+    },
+    "promedioSistema": 14551.92,
+    "variacionDiariaPct": -0.07
+  },
+  {
+    "dia": 8,
+    "fecha": "2026-10-04",
+    "valores": {
+      "POPULAR": 14347.48,
+      "BN-VITAL": 14076.18,
+      "BCR-PENSION": 13693.63,
+      "BACSJ PENSIONES": 13731.19,
+      "CCSS-OPC": 15730.73,
+      "VIDA PLENA": 15742.92
+    },
+    "promedioSistema": 14553.69,
+    "variacionDiariaPct": 0.01
+  },
+  {
+    "dia": 9,
+    "fecha": "2026-10-05",
+    "valores": {
+      "POPULAR": 14391.47,
+      "BN-VITAL": 14130.48,
+      "BCR-PENSION": 13721.97,
+      "BACSJ PENSIONES": 13754.86,
+      "CCSS-OPC": 15767.97,
+      "VIDA PLENA": 15777.41
+    },
+    "promedioSistema": 14590.69,
+    "variacionDiariaPct": 0.25
+  },
+  {
+    "dia": 10,
+    "fecha": "2026-10-06",
+    "valores": {
+      "POPULAR": 14402.88,
+      "BN-VITAL": 14163.17,
+      "BCR-PENSION": 13760.43,
+      "BACSJ PENSIONES": 13799.67,
+      "CCSS-OPC": 15765.44,
+      "VIDA PLENA": 15784.23
+    },
+    "promedioSistema": 14612.64,
+    "variacionDiariaPct": 0.15
+  },
+  {
+    "dia": 11,
+    "fecha": "2026-10-07",
+    "valores": {
+      "POPULAR": 14354.71,
+      "BN-VITAL": 14096.5,
+      "BCR-PENSION": 13692.02,
+      "BACSJ PENSIONES": 13730.21,
+      "CCSS-OPC": 15710.77,
+      "VIDA PLENA": 15738.07
+    },
+    "promedioSistema": 14553.71,
+    "variacionDiariaPct": -0.4
+  },
+  {
+    "dia": 12,
+    "fecha": "2026-10-08",
+    "valores": {
+      "POPULAR": 14250.6,
+      "BN-VITAL": 14013.31,
+      "BCR-PENSION": 13646.83,
+      "BACSJ PENSIONES": 13686.83,
+      "CCSS-OPC": 15604.46,
+      "VIDA PLENA": 15677.42
+    },
+    "promedioSistema": 14479.91,
+    "variacionDiariaPct": -0.51
+  },
+  {
+    "dia": 13,
+    "fecha": "2026-10-09",
+    "valores": {
+      "POPULAR": 14313.8,
+      "BN-VITAL": 14026.15,
+      "BCR-PENSION": 13683.9,
+      "BACSJ PENSIONES": 13736.17,
+      "CCSS-OPC": 15656.59,
+      "VIDA PLENA": 15728.99
+    },
+    "promedioSistema": 14524.27,
+    "variacionDiariaPct": 0.31
+  },
+  {
+    "dia": 14,
+    "fecha": "2026-10-10",
+    "valores": {
+      "POPULAR": 14274.49,
+      "BN-VITAL": 13987.87,
+      "BCR-PENSION": 13651.56,
+      "BACSJ PENSIONES": 13704.09,
+      "CCSS-OPC": 15614.21,
+      "VIDA PLENA": 15699.16
+    },
+    "promedioSistema": 14488.56,
+    "variacionDiariaPct": -0.25
+  },
+  {
+    "dia": 15,
+    "fecha": "2026-10-11",
+    "valores": {
+      "POPULAR": 14276.24,
+      "BN-VITAL": 13989.36,
+      "BCR-PENSION": 13653.34,
+      "BACSJ PENSIONES": 13705.96,
+      "CCSS-OPC": 15616.05,
+      "VIDA PLENA": 15701.38
+    },
+    "promedioSistema": 14490.39,
+    "variacionDiariaPct": 0.01
+  },
+  {
+    "dia": 16,
+    "fecha": "2026-10-12",
+    "valores": {
+      "POPULAR": 14247.18,
+      "BN-VITAL": 13995.28,
+      "BCR-PENSION": 13655.05,
+      "BACSJ PENSIONES": 13717.91,
+      "CCSS-OPC": 15595.98,
+      "VIDA PLENA": 15696.81
+    },
+    "promedioSistema": 14484.7,
+    "variacionDiariaPct": -0.04
+  },
+  {
+    "dia": 17,
+    "fecha": "2026-10-13",
+    "valores": {
+      "POPULAR": 14228.49,
+      "BN-VITAL": 13937.49,
+      "BCR-PENSION": 13625.48,
+      "BACSJ PENSIONES": 13700.44,
+      "CCSS-OPC": 15573.68,
+      "VIDA PLENA": 15677.7
+    },
+    "promedioSistema": 14457.21,
+    "variacionDiariaPct": -0.19
+  },
+  {
+    "dia": 18,
+    "fecha": "2026-10-14",
+    "valores": {
+      "POPULAR": 14150.4,
+      "BN-VITAL": 13896.89,
+      "BCR-PENSION": 13604.72,
+      "BACSJ PENSIONES": 13672.77,
+      "CCSS-OPC": 15509.34,
+      "VIDA PLENA": 15642.87
+    },
+    "promedioSistema": 14412.83,
+    "variacionDiariaPct": -0.31
+  },
+  {
+    "dia": 19,
+    "fecha": "2026-10-15",
+    "valores": {
+      "POPULAR": 14138.93,
+      "BN-VITAL": 13798.53,
+      "BCR-PENSION": 13582.77,
+      "BACSJ PENSIONES": 13671.09,
+      "CCSS-OPC": 15484.75,
+      "VIDA PLENA": 15639.28
+    },
+    "promedioSistema": 14385.89,
+    "variacionDiariaPct": -0.19
+  },
+  {
+    "dia": 20,
+    "fecha": "2026-10-16",
+    "valores": {
+      "POPULAR": 14052.13,
+      "BN-VITAL": 13786.69,
+      "BCR-PENSION": 13572.14,
+      "BACSJ PENSIONES": 13674.82,
+      "CCSS-OPC": 15442.26,
+      "VIDA PLENA": 15616.31
+    },
+    "promedioSistema": 14357.39,
+    "variacionDiariaPct": -0.2
+  },
+  {
+    "dia": 21,
+    "fecha": "2026-10-17",
+    "valores": {
+      "POPULAR": 14051.58,
+      "BN-VITAL": 13785.93,
+      "BCR-PENSION": 13571.97,
+      "BACSJ PENSIONES": 13674.71,
+      "CCSS-OPC": 15441.59,
+      "VIDA PLENA": 15616.69
+    },
+    "promedioSistema": 14357.08,
+    "variacionDiariaPct": 0
+  },
+  {
+    "dia": 22,
+    "fecha": "2026-10-18",
+    "valores": {
+      "POPULAR": 14053.33,
+      "BN-VITAL": 13787.42,
+      "BCR-PENSION": 13573.77,
+      "BACSJ PENSIONES": 13676.58,
+      "CCSS-OPC": 15443.43,
+      "VIDA PLENA": 15618.9
+    },
+    "promedioSistema": 14358.9,
+    "variacionDiariaPct": 0.01
+  },
+  {
+    "dia": 23,
+    "fecha": "2026-10-19",
+    "valores": {
+      "POPULAR": 14091.63,
+      "BN-VITAL": 13759.82,
+      "BCR-PENSION": 13577.62,
+      "BACSJ PENSIONES": 13670.7,
+      "CCSS-OPC": 15452.03,
+      "VIDA PLENA": 15615.06
+    },
+    "promedioSistema": 14361.14,
+    "variacionDiariaPct": 0.02
+  },
+  {
+    "dia": 24,
+    "fecha": "2026-10-20",
+    "valores": {
+      "POPULAR": 14073.09,
+      "BN-VITAL": 13746.76,
+      "BCR-PENSION": 13568.03,
+      "BACSJ PENSIONES": 13675.35,
+      "CCSS-OPC": 15445.49,
+      "VIDA PLENA": 15624.23
+    },
+    "promedioSistema": 14355.49,
+    "variacionDiariaPct": -0.04
+  },
+  {
+    "dia": 25,
+    "fecha": "2026-10-21",
+    "valores": {
+      "POPULAR": 14154.96,
+      "BN-VITAL": 13808.19,
+      "BCR-PENSION": 13623.98,
+      "BACSJ PENSIONES": 13731.02,
+      "CCSS-OPC": 15508.59,
+      "VIDA PLENA": 15663.78
+    },
+    "promedioSistema": 14415.09,
+    "variacionDiariaPct": 0.42
+  },
+  {
+    "dia": 26,
+    "fecha": "2026-10-22",
+    "valores": {
+      "POPULAR": 14079.14,
+      "BN-VITAL": 13776.4,
+      "BCR-PENSION": 13592.07,
+      "BACSJ PENSIONES": 13707,
+      "CCSS-OPC": 15436.23,
+      "VIDA PLENA": 15610.33
+    },
+    "promedioSistema": 14366.86,
+    "variacionDiariaPct": -0.33
+  },
+  {
+    "dia": 27,
+    "fecha": "2026-10-23",
+    "valores": {
+      "POPULAR": 14065.04,
+      "BN-VITAL": 13721.33,
+      "BCR-PENSION": 13576.36,
+      "BACSJ PENSIONES": 13692.46,
+      "CCSS-OPC": 15404.27,
+      "VIDA PLENA": 15587.27
+    },
+    "promedioSistema": 14341.12,
+    "variacionDiariaPct": -0.18
+  },
+  {
+    "dia": 28,
+    "fecha": "2026-10-24",
+    "valores": {
+      "POPULAR": 14032.55,
+      "BN-VITAL": 13689.95,
+      "BCR-PENSION": 13549.02,
+      "BACSJ PENSIONES": 13664.86,
+      "CCSS-OPC": 15368.88,
+      "VIDA PLENA": 15562.27
+    },
+    "promedioSistema": 14311.26,
+    "variacionDiariaPct": -0.21
+  },
+  {
+    "dia": 29,
+    "fecha": "2026-10-25",
+    "valores": {
+      "POPULAR": 14034.31,
+      "BN-VITAL": 13691.46,
+      "BCR-PENSION": 13550.82,
+      "BACSJ PENSIONES": 13666.72,
+      "CCSS-OPC": 15370.71,
+      "VIDA PLENA": 15564.48
+    },
+    "promedioSistema": 14313.08,
+    "variacionDiariaPct": 0.01
+  },
+  {
+    "dia": 30,
+    "fecha": "2026-10-26",
+    "valores": {
+      "POPULAR": 14092.46,
+      "BN-VITAL": 13711.64,
+      "BCR-PENSION": 13573.95,
+      "BACSJ PENSIONES": 13688.75,
+      "CCSS-OPC": 15419.06,
+      "VIDA PLENA": 15572.56
+    },
+    "promedioSistema": 14343.07,
+    "variacionDiariaPct": 0.21
+  },
+  {
+    "dia": 31,
+    "fecha": "2026-10-27",
+    "valores": {
+      "POPULAR": 14160.69,
+      "BN-VITAL": 13795.96,
+      "BCR-PENSION": 13620.36,
+      "BACSJ PENSIONES": 13732.04,
+      "CCSS-OPC": 15485.33,
+      "VIDA PLENA": 15617.91
+    },
+    "promedioSistema": 14402.05,
+    "variacionDiariaPct": 0.41
   }
 ];
 
@@ -1244,7 +1277,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 9.99,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2025-11",
@@ -1261,7 +1294,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 9.75,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2025-12",
@@ -1278,7 +1311,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 11.23,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-01",
@@ -1295,7 +1328,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 13.87,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-02",
@@ -1312,7 +1345,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 12.07,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-03",
@@ -1329,7 +1362,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 10.72,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-04",
@@ -1346,7 +1379,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 13.23,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-05",
@@ -1363,7 +1396,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 11.89,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-06",
@@ -1380,7 +1413,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 11.24,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-07",
@@ -1397,7 +1430,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 9.39,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-08",
@@ -1414,7 +1447,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 9.72,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   },
   {
     "mesId": "2026-09",
@@ -1431,7 +1464,7 @@ export const SERIE_MENSUAL_RENTABILIDAD: RentabilidadMensualPunto[] = [
     },
     "promedioRealSistema": 8.32,
     "ipcAño": -1.87,
-    "activosNetosCRC": 15472154859965
+    "activosNetosCRC": 15710549576406
   }
 ];
 
